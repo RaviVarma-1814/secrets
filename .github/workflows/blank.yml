@@ -6,4 +6,4 @@ jobs:
    steps:
      - name: secret
        run: |
-         echo "this is ${{ secrets.swamy_secret }}"
+         echo "this is ${{ vars.swamy_secret }}"
