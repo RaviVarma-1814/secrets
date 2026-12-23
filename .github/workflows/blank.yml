@@ -1,0 +1,9 @@
+name: secrets
+on: workflow_dispatch
+jobs:
+  secret:
+   runs-on: ubuntu-latest
+   steps:
+     - name: secret
+       run: |
+         echo "this is ${{ secrets.swamy_secret }}"
